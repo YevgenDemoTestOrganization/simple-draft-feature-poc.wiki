@@ -1,1 +1,1 @@
-- cyclic dependency checker (for more detail look into draft implementation )
+- cyclic dependency checker (for more detail look into draft implementation [CyclicDependencyChecker](https://github.com/YevgenDemoTestOrganization/simple-draft-feature-poc/blob/main/src/main/java/com/levik/features/cyclic/CyclicDependencyChecker.java))
