@@ -1,1 +1,2 @@
 - cyclic dependency checker (for more detail look into draft implementation [CyclicDependencyChecker](https://github.com/YevgenDemoTestOrganization/simple-draft-feature-poc/blob/main/src/main/java/com/levik/features/cyclic/CyclicDependencyChecker.java))
+- DI with field, setter, and constructor injection [link](https://github.com/YevgenDemoTestOrganization/simple-draft-feature-poc/tree/main/src/main/java/com/levik/features/di)
